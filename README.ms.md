@@ -161,11 +161,13 @@ Kami tidak mengurangkan bilangan langkah, tidak menambah negative prompt dan tid
 - Fail model tidak disimpan di sini; ia dimuat turun daripada sumber di atas di bawah lesen masing-masing (Hugging Face menyenaraikan Apache-2.0 untuk kesemuanya, dibaca pada 2026-11-13). Model card tidak menyatakan siapa pemilik imej yang dijana, dan kami tidak membuat sebarang tuntutan mengenainya.
 - **cuDNN dan runtime CUDA ialah hak milik NVIDIA** dan tidak berada di bawah lesen repositori ini. cuDNN dimuat turun daripada pelayan NVIDIA di bawah lesen NVIDIA (`--no-cudnn` melangkaunya); DLL runtime CUDA berada dalam zip berasingan yang tidak diubah suai (CUDA Toolkit EULA, Attachment A). Butiran dan perkara yang tidak dapat kami sahkan: [`THIRD_PARTY.md`](THIRD_PARTY.md).
 - **Kredit.** Mengekalkan fail `NOTICE` bersama salinan dan karya terbitan ialah syarat (Apache-2.0, bahagian 4). Di luar itu, baris seperti "Based on Sınırsız Foto by Ali Haydar Öztürk (Ozturk), https://github.com/alexturkey" amat dihargai, tetapi tidak diwajibkan.
-- Sila baca [`ETHICS.md`](ETHICS.md): setiap imej bersifat sintetik, dan anda bertanggungjawab ke atas apa yang anda terbitkan.
+- Sila baca [`ETHICS.md`](ETHICS.md): setiap imej bersifat sintetik, dan anda bertanggungjawab ke atas apa yang anda terbitkan. PNG tidak membawa label "dijana oleh AI" mahupun tera air halimunan; data teksnya mengandungi prompt dan tetapan penjanaan, jadi semuanya turut dibawa apabila fail dikongsi.
 
 ## Menyumbang
 
 Perkara paling berguna yang boleh anda lakukan ialah **menguji kad anda** dan memberitahu kami apa yang berlaku: nama GPU, pemacu, RAM, `run.json` dan baris terakhir log (borang isu "Hardware test report"). Pembetulan pada dokumen dan skrip juga dialu-alukan; lihat [`CONTRIBUTING.md`](CONTRIBUTING.md). Laporan keselamatan dihantar melalui saluran persendirian dalam [`SECURITY.md`](SECURITY.md).
+
+Jalankan hanya arahan yang ditulis dalam dokumen repositori ini; jika anda tidak pasti tentang arahan atau fail daripada komen, tanya dahulu. Satu-satunya alamat rasmi projek ini ialah <https://github.com/alexturkey/z-image-turbo-pascal-4gb>
 
 [Panduan pemasangan untuk ejen AI](AGENTS.md) · [Hasil ukuran](docs/MEASUREMENTS.md) · [Penyelesaian masalah](docs/TROUBLESHOOTING.md) · [Membina enjin](docs/BUILD.md) · [Patch](patches/README.md) · [Prompts](docs/PROMPTS.md) · [Pihak ketiga](THIRD_PARTY.md) · [Log perubahan](CHANGELOG.md)
 

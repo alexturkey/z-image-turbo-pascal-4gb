@@ -161,11 +161,13 @@ Non riduciamo i passi, non aggiungiamo un negative prompt e non attiviamo la cac
 - I file dei modelli non sono conservati qui; vengono scaricati dalle fonti indicate sopra, con le rispettive licenze (Hugging Face indica Apache-2.0 per tutti, letto il 2026-11-13). La model card non dice nulla su a chi appartengano le immagini generate, e noi non avanziamo alcuna pretesa in merito.
 - **cuDNN e il runtime CUDA sono proprietà di NVIDIA** e non sono sotto la licenza di questo repository. cuDNN viene scaricato dal server di NVIDIA con la licenza di NVIDIA (`--no-cudnn` lo salta); le DLL del runtime CUDA sono in uno zip separato e non modificato (CUDA Toolkit EULA, Attachment A). Dettagli e ciò che non abbiamo potuto verificare: [`THIRD_PARTY.md`](THIRD_PARTY.md).
 - **Crediti.** Conservare il file `NOTICE` insieme alle copie e alle opere derivate è la condizione (Apache-2.0, sezione 4). Oltre a questo, una riga come "Based on Sınırsız Foto by Ali Haydar Öztürk (Ozturk), https://github.com/alexturkey" è gradita, non obbligatoria.
-- Leggi [`ETHICS.md`](ETHICS.md): ogni immagine è sintetica e sei tu il responsabile di ciò che pubblichi.
+- Leggi [`ETHICS.md`](ETHICS.md): ogni immagine è sintetica e sei tu il responsabile di ciò che pubblichi. Il PNG non porta né un'etichetta «generato dall'IA» né una filigrana invisibile; i suoi dati di testo contengono il prompt e le impostazioni, che quindi viaggiano con il file quando lo condividete.
 
 ## Contribuire
 
 La cosa più utile che puoi fare è **testare la tua scheda** e raccontarci com'è andata: nome della GPU, driver, RAM, il `run.json` e le ultime righe del log (il modulo di segnalazione "Hardware test report"). Sono benvenute anche le correzioni ai documenti e agli script; vedi [`CONTRIBUTING.md`](CONTRIBUTING.md). Le segnalazioni di sicurezza passano dal canale privato descritto in [`SECURITY.md`](SECURITY.md).
+
+Eseguite solo i comandi scritti nei documenti di questo repository; se avete dubbi su un comando o un file pubblicato in un commento, chiedete prima. L'unico indirizzo ufficiale di questo progetto è <https://github.com/alexturkey/z-image-turbo-pascal-4gb>
 
 [Guida all'installazione per agenti AI](AGENTS.md) · [Misure](docs/MEASUREMENTS.md) · [Risoluzione dei problemi](docs/TROUBLESHOOTING.md) · [Compilare il motore](docs/BUILD.md) · [Patch](patches/README.md) · [Prompt](docs/PROMPTS.md) · [Terze parti](THIRD_PARTY.md) · [Registro delle modifiche](CHANGELOG.md)
 

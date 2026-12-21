@@ -161,11 +161,13 @@ We verlagen de stappen niet, voegen geen negatieve prompt toe en zetten caching 
 - Modelbestanden worden hier niet opgeslagen; ze worden van de bovenstaande bronnen gedownload onder hun eigen licenties (Hugging Face vermeldt voor allemaal Apache-2.0, gelezen op 2026-11-13). De modelkaart zegt niets over wie de eigenaar is van gegenereerde afbeeldingen, en wij maken daar geen aanspraak op.
 - **cuDNN en de CUDA-runtime zijn eigendom van NVIDIA** en vallen niet onder de licentie van deze repository. cuDNN wordt van de server van NVIDIA gedownload onder de licentie van NVIDIA (`--no-cudnn` slaat het over); de DLL's van de CUDA-runtime staan in een aparte, ongewijzigde zip (CUDA Toolkit EULA, Attachment A). Details en wat we niet konden verifiëren: [`THIRD_PARTY.md`](THIRD_PARTY.md).
 - **Naamsvermelding.** Het bestand `NOTICE` behouden bij kopieën en afgeleide werken is de voorwaarde (Apache-2.0, sectie 4). Daarnaast stellen we een regel als "Based on Sınırsız Foto by Ali Haydar Öztürk (Ozturk), https://github.com/alexturkey" op prijs; die is gewenst, niet verplicht.
-- Lees alsjeblieft [`ETHICS.md`](ETHICS.md): elke afbeelding is synthetisch, en je bent zelf verantwoordelijk voor wat je publiceert.
+- Lees alsjeblieft [`ETHICS.md`](ETHICS.md): elke afbeelding is synthetisch, en je bent zelf verantwoordelijk voor wat je publiceert. De PNG draagt geen label "door AI gegenereerd" en geen onzichtbaar watermerk; de tekstgegevens bevatten de prompt en de instellingen, dus die gaan mee als u het bestand deelt.
 
 ## Bijdragen
 
 Het nuttigste wat je kunt doen is **je kaart testen** en ons vertellen wat er gebeurde: naam van de GPU, driver, RAM, de `run.json` en de laatste regels van het log (het issueformulier "Hardware test report"). Verbeteringen aan de documenten en aan de scripts zijn ook welkom; zie [`CONTRIBUTING.md`](CONTRIBUTING.md). Beveiligingsmeldingen gaan via de privéroute in [`SECURITY.md`](SECURITY.md).
+
+Voer alleen de opdrachten uit die in de documenten van deze repository staan; twijfelt u aan een opdracht of bestand uit een reactie, vraag het dan eerst. Het enige officiële adres van dit project is <https://github.com/alexturkey/z-image-turbo-pascal-4gb>
 
 [Installatiegids voor AI-agenten](AGENTS.md) · [Metingen](docs/MEASUREMENTS.md) · [Problemen oplossen](docs/TROUBLESHOOTING.md) · [De engine bouwen](docs/BUILD.md) · [Patches](patches/README.md) · [Prompts](docs/PROMPTS.md) · [Derden](THIRD_PARTY.md) · [Wijzigingslogboek](CHANGELOG.md)
 

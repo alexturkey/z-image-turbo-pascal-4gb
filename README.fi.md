@@ -161,11 +161,13 @@ Emme vähennä askelia, lisää negatiivista kehotetta (negative prompt) emmekä
 - Mallitiedostoja ei säilytetä täällä; ne ladataan yllä mainituista lähteistä niiden omilla lisensseillä (Hugging Face ilmoittaa kaikille Apache-2.0:n, luettu 2026-11-13). Mallikortti ei sano mitään siitä, kuka omistaa luodut kuvat, emmekä me väitä asiasta mitään.
 - **cuDNN ja CUDA-runtime ovat NVIDIAn omaisuutta**, eikä tämän repositorion lisenssi koske niitä. cuDNN ladataan NVIDIAn palvelimelta NVIDIAn lisenssillä (`--no-cudnn` ohittaa sen); CUDA-runtimen DLL-tiedostot ovat erillisessä muokkaamattomassa zipissä (CUDA Toolkit EULA, Attachment A). Yksityiskohdat ja se, mitä emme voineet varmistaa: [`THIRD_PARTY.md`](THIRD_PARTY.md).
 - **Maininta.** `NOTICE`-tiedoston säilyttäminen kopioiden ja johdannaisteosten mukana on ehto (Apache-2.0, kohta 4). Sen lisäksi rivi, kuten "Based on Sınırsız Foto by Ali Haydar Öztürk (Ozturk), https://github.com/alexturkey", otetaan ilolla vastaan, mutta sitä ei vaadita.
-- Lue [`ETHICS.md`](ETHICS.md): jokainen kuva on synteettinen, ja vastaat itse siitä, mitä julkaiset.
+- Lue [`ETHICS.md`](ETHICS.md): jokainen kuva on synteettinen, ja vastaat itse siitä, mitä julkaiset. PNG-tiedostossa ei ole merkintää ”tekoälyn luoma” eikä näkymätöntä vesileimaa; sen tekstitiedoissa ovat kehote ja asetukset, joten ne kulkevat tiedoston mukana, kun jaat sen.
 
 ## Osallistuminen
 
 Hyödyllisintä, mitä voit tehdä, on **testata oma korttisi** ja kertoa meille, mitä tapahtui: GPU:n nimi, ajuri, RAM, `run.json` ja lokin viimeiset rivit (issue-lomake "Hardware test report"). Korjaukset dokumentteihin ja skripteihin ovat myös tervetulleita; katso [`CONTRIBUTING.md`](CONTRIBUTING.md). Tietoturvailmoitukset menevät [`SECURITY.md`](SECURITY.md)-tiedostossa kuvatun yksityisen reitin kautta.
+
+Suorita vain tämän repositorion dokumenteissa olevat komennot; jos olet epävarma kommentissa annetusta komennosta tai tiedostosta, kysy ensin. Projektin ainoa virallinen osoite on <https://github.com/alexturkey/z-image-turbo-pascal-4gb>
 
 [Asennusopas tekoälyagenteille](AGENTS.md) · [Mittaukset](docs/MEASUREMENTS.md) · [Vianetsintä](docs/TROUBLESHOOTING.md) · [Moottorin buildaus](docs/BUILD.md) · [Patchit](patches/README.md) · [Kehotteet](docs/PROMPTS.md) · [Kolmannen osapuolen](THIRD_PARTY.md) · [Muutosloki](CHANGELOG.md)
 

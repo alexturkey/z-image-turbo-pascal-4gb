@@ -161,11 +161,13 @@ Hindi namin ibinababa ang mga hakbang, hindi kami nagdaragdag ng negative prompt
 - Hindi itinatabi rito ang mga model file; dina-download ang mga ito mula sa mga pinagmulan sa itaas sa ilalim ng kani-kanilang lisensya (Apache-2.0 ang nakalista ng Hugging Face para sa lahat ng mga ito, binasa noong 2026-11-13). Walang sinasabi ang model card tungkol sa kung sino ang may-ari ng mga nabuong larawan, at wala rin kaming inaangking anuman tungkol dito.
 - **Pag-aari ng NVIDIA ang cuDNN at ang CUDA runtime** at wala sila sa ilalim ng lisensya ng repository na ito. Dina-download ang cuDNN mula sa server ng NVIDIA sa ilalim ng lisensya ng NVIDIA (nilalaktawan ito ng `--no-cudnn`); ang mga DLL ng CUDA runtime ay nasa hiwalay at hindi binagong zip (CUDA Toolkit EULA, Attachment A). Mga detalye at kung ano ang hindi namin napatunayan: [`THIRD_PARTY.md`](THIRD_PARTY.md).
 - **Kredito.** Ang pag-iingat ng `NOTICE` file kasama ng mga kopya at derivative na gawa ang kondisyon (Apache-2.0, section 4). Higit pa roon, malugod naming tatanggapin, ngunit hindi ito kinakailangan, ang isang linya tulad ng "Based on Sınırsız Foto by Ali Haydar Öztürk (Ozturk), https://github.com/alexturkey".
-- Pakibasa ang [`ETHICS.md`](ETHICS.md): sintetiko ang bawat larawan, at ikaw ang responsable sa anumang ilalathala mo.
+- Pakibasa ang [`ETHICS.md`](ETHICS.md): sintetiko ang bawat larawan, at ikaw ang responsable sa anumang ilalathala mo. Walang label na "gawa ng AI" at walang nakatagong watermark ang PNG; nasa text data nito ang prompt at mga setting, kaya sumasama ang mga ito kapag ibinahagi mo ang file.
 
 ## Pag-ambag
 
 Ang pinakamakatutulong na magagawa mo ay **subukan ang card mo** at ipaalam sa amin ang nangyari: pangalan ng GPU, driver, RAM, ang `run.json` at ang mga huling linya ng log (ang "Hardware test report" na issue form). Malugod ding tinatanggap ang mga pagwawasto sa mga dokumento at sa mga script; tingnan ang [`CONTRIBUTING.md`](CONTRIBUTING.md). Dumadaan ang mga ulat sa seguridad sa pribadong ruta sa [`SECURITY.md`](SECURITY.md).
+
+Patakbuhin lamang ang mga command na nakasulat sa mga dokumento ng repository na ito; kung hindi ka sigurado sa command o file na nasa komento, magtanong muna. Ang tanging opisyal na address ng proyektong ito ay <https://github.com/alexturkey/z-image-turbo-pascal-4gb>
 
 [Gabay sa pag-install para sa mga AI agent](AGENTS.md) · [Mga sukat](docs/MEASUREMENTS.md) · [Pag-troubleshoot](docs/TROUBLESHOOTING.md) · [Pag-build ng engine](docs/BUILD.md) · [Mga patch](patches/README.md) · [Mga prompt](docs/PROMPTS.md) · [Third-party](THIRD_PARTY.md) · [Talaan ng mga pagbabago](CHANGELOG.md)
 

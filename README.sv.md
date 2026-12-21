@@ -161,11 +161,13 @@ Vi sänker inte antalet steg, lägger inte till en negativ prompt och slår inte
 - Modellfiler lagras inte här; de laddas ner från källorna ovan under sina egna licenser (Hugging Face anger Apache-2.0 för alla, läst 2026-11-13). Modellkortet säger ingenting om vem som äger genererade bilder, och vi gör inga anspråk på det.
 - **cuDNN och CUDA-körmiljön tillhör NVIDIA** och omfattas inte av det här repots licens. cuDNN laddas ner från NVIDIA:s server under NVIDIA:s licens (`--no-cudnn` hoppar över det); CUDA-körmiljöns DLL-filer ligger i en separat, oförändrad zip (CUDA Toolkit EULA, Attachment A). Detaljer och det vi inte kunde verifiera: [`THIRD_PARTY.md`](THIRD_PARTY.md).
 - **Erkännande.** Att behålla filen `NOTICE` vid kopior och härledda verk är villkoret (Apache-2.0, avsnitt 4). Utöver det sätter vi värde på en rad som "Based on Sınırsız Foto by Ali Haydar Öztürk (Ozturk), https://github.com/alexturkey"; den är önskad, inte obligatorisk.
-- Läs gärna [`ETHICS.md`](ETHICS.md): varje bild är syntetisk, och du ansvarar själv för det du publicerar.
+- Läs gärna [`ETHICS.md`](ETHICS.md): varje bild är syntetisk, och du ansvarar själv för det du publicerar. PNG-filen har varken en märkning ”AI-genererad” eller en osynlig vattenstämpel; dess textdata innehåller prompten och inställningarna, så de följer med när du delar filen.
 
 ## Bidra
 
 Det mest användbara du kan göra är att **testa ditt kort** och berätta vad som hände: grafikkortets namn, drivrutin, RAM, `run.json` och de sista raderna i loggen (ärendeformuläret "Hardware test report"). Rättelser i dokumenten och i skripten är också välkomna; se [`CONTRIBUTING.md`](CONTRIBUTING.md). Säkerhetsrapporter går via den privata vägen i [`SECURITY.md`](SECURITY.md).
+
+Kör bara de kommandon som står i det här repositoriets dokument; är du osäker på ett kommando eller en fil från en kommentar, fråga först. Projektets enda officiella adress är <https://github.com/alexturkey/z-image-turbo-pascal-4gb>
 
 [Installationsguide för AI-agenter](AGENTS.md) · [Mätningar](docs/MEASUREMENTS.md) · [Felsökning](docs/TROUBLESHOOTING.md) · [Bygga motorn](docs/BUILD.md) · [Patchar](patches/README.md) · [Prompter](docs/PROMPTS.md) · [Tredje part](THIRD_PARTY.md) · [Ändringslogg](CHANGELOG.md)
 

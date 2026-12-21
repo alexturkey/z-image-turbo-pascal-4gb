@@ -160,11 +160,13 @@ python scripts/generate.py --prompt-file prompts/eiffel.txt --width 1344 --heigh
 - 模型文件不存放在这里；它们从上面列出的来源下载，适用各自的许可证（Hugging Face 上全部标注为 Apache-2.0，读取日期 2026-11-13）。模型卡没有说明生成图像的归属，我们对此也不作任何主张。
 - **cuDNN 和 CUDA 运行时归 NVIDIA 所有**，不适用本仓库的许可证。cuDNN 从 NVIDIA 的服务器下载，适用 NVIDIA 的许可证（`--no-cudnn` 则跳过）；CUDA 运行时的 DLL 放在一个单独的、未经修改的 zip 中（CUDA Toolkit EULA，附件 A）。详情以及我们未能核实的部分见 [`THIRD_PARTY.md`](THIRD_PARTY.md)。
 - **署名。** 在副本和衍生作品中保留 `NOTICE` 文件是条件（Apache-2.0，第 4 条）。除此之外，如果你愿意写一行类似 "Based on Sınırsız Foto by Ali Haydar Öztürk (Ozturk), https://github.com/alexturkey" 的话，我们会很感谢，但这不是必须的。
-- 请阅读 [`ETHICS.md`](ETHICS.md)：每一张图都是合成的，你对自己发布的内容负责。
+- 请阅读 [`ETHICS.md`](ETHICS.md)：每一张图都是合成的，你对自己发布的内容负责。 PNG 不带"AI 生成"标记，也没有隐形水印；其文本数据包含提示词和生成设置，因此分享文件时这些信息会一并带出。
 
 ## 参与贡献
 
 最有帮助的是**测试你自己的显卡**并告诉我们结果：GPU 名称、驱动、内存、`run.json`，以及日志的最后几行（"Hardware test report" 问题表单）。也欢迎修正文档和脚本；见 [`CONTRIBUTING.md`](CONTRIBUTING.md)。安全问题请通过 [`SECURITY.md`](SECURITY.md) 中的私密渠道报告。
+
+只运行本仓库文档中写明的命令；如果对评论中发布的命令或文件没有把握，请先提问。本项目唯一的官方地址： <https://github.com/alexturkey/z-image-turbo-pascal-4gb>
 
 [AI 助手安装指南](AGENTS.md) · [测量数据](docs/MEASUREMENTS.md) · [故障排查](docs/TROUBLESHOOTING.md) · [编译引擎](docs/BUILD.md) · [补丁](patches/README.md) · [提示词](docs/PROMPTS.md) · [第三方](THIRD_PARTY.md) · [更新日志](CHANGELOG.md)
 

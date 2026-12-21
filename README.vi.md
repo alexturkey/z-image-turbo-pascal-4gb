@@ -161,11 +161,13 @@ Chúng tôi không giảm số bước, không thêm negative prompt và không 
 - Các tệp model không được lưu ở đây; chúng được tải từ các nguồn ở trên theo giấy phép riêng của từng cái (Hugging Face ghi Apache-2.0 cho tất cả, đọc ngày 2026-11-13). Model card không nói gì về việc ai sở hữu các ảnh được tạo ra, và chúng tôi cũng không đưa ra tuyên bố nào về điều đó.
 - **cuDNN và CUDA runtime là tài sản của NVIDIA** và không nằm dưới giấy phép của repository này. cuDNN được tải từ máy chủ của NVIDIA theo giấy phép của NVIDIA (`--no-cudnn` bỏ qua bước này); các DLL của CUDA runtime nằm trong một tệp zip riêng, không sửa đổi (CUDA Toolkit EULA, Attachment A). Chi tiết và những gì chúng tôi chưa thể xác minh: [`THIRD_PARTY.md`](THIRD_PARTY.md).
 - **Ghi công.** Giữ tệp `NOTICE` cùng với các bản sao và tác phẩm phái sinh là điều kiện (Apache-2.0, mục 4). Ngoài ra, một dòng như "Based on Sınırsız Foto by Ali Haydar Öztürk (Ozturk), https://github.com/alexturkey" sẽ được trân trọng, nhưng không bắt buộc.
-- Xin đọc [`ETHICS.md`](ETHICS.md): mọi bức ảnh đều là ảnh tổng hợp, và bạn chịu trách nhiệm về những gì mình công bố.
+- Xin đọc [`ETHICS.md`](ETHICS.md): mọi bức ảnh đều là ảnh tổng hợp, và bạn chịu trách nhiệm về những gì mình công bố. Tệp PNG không mang nhãn "do AI tạo" và không có thủy vân ẩn; dữ liệu văn bản của nó chứa prompt và thiết lập tạo ảnh, nên chúng đi theo tệp khi bạn chia sẻ.
 
 ## Đóng góp
 
 Việc hữu ích nhất bạn có thể làm là **thử card của bạn** và cho chúng tôi biết kết quả: tên GPU, driver, RAM, tệp `run.json` và các dòng cuối của log (mẫu issue "Hardware test report"). Các bản sửa cho tài liệu và script cũng được hoan nghênh; xem [`CONTRIBUTING.md`](CONTRIBUTING.md). Báo cáo bảo mật đi qua kênh riêng trong [`SECURITY.md`](SECURITY.md).
+
+Chỉ chạy các lệnh được viết trong tài liệu của kho mã này; nếu chưa chắc về một lệnh hay tệp đăng trong bình luận, hãy hỏi trước. Địa chỉ chính thức duy nhất của dự án này là <https://github.com/alexturkey/z-image-turbo-pascal-4gb>
 
 [Hướng dẫn cài đặt cho AI agent](AGENTS.md) · [Số đo](docs/MEASUREMENTS.md) · [Khắc phục sự cố](docs/TROUBLESHOOTING.md) · [Build engine](docs/BUILD.md) · [Các bản vá](patches/README.md) · [Prompt](docs/PROMPTS.md) · [Bên thứ ba](THIRD_PARTY.md) · [Nhật ký thay đổi](CHANGELOG.md)
 

@@ -161,11 +161,13 @@ Hatupunguzi hatua, hatuongezi negative prompt wala hatuwashi caching: modeli ili
 - Faili za modeli hazihifadhiwi hapa; hupakuliwa kutoka vyanzo vilivyo hapo juu chini ya leseni zake zenyewe (Hugging Face inaorodhesha Apache-2.0 kwa zote, ilisomwa tarehe 2026-11-13). Model card haisemi lolote kuhusu nani anamiliki picha zilizotengenezwa, na sisi hatudai lolote kuhusu hilo.
 - **cuDNN na CUDA runtime ni mali ya NVIDIA** na haziko chini ya leseni ya hazina hii. cuDNN hupakuliwa kutoka seva ya NVIDIA chini ya leseni ya NVIDIA (`--no-cudnn` huruka hatua hii); DLL za CUDA runtime ziko katika zip tofauti isiyobadilishwa (CUDA Toolkit EULA, Attachment A). Maelezo na kile ambacho hatukuweza kuthibitisha: [`THIRD_PARTY.md`](THIRD_PARTY.md).
 - **Sifa.** Kuweka faili ya `NOTICE` pamoja na nakala na kazi zilizotokana nayo ni sharti (Apache-2.0, kifungu cha 4). Zaidi ya hapo, mstari kama "Based on Sınırsız Foto by Ali Haydar Öztürk (Ozturk), https://github.com/alexturkey" unakaribishwa kwa shukrani, lakini si wa lazima.
-- Tafadhali soma [`ETHICS.md`](ETHICS.md): kila picha ni ya kutengenezwa (synthetic), na wewe unawajibika kwa unachochapisha.
+- Tafadhali soma [`ETHICS.md`](ETHICS.md): kila picha ni ya kutengenezwa (synthetic), na wewe unawajibika kwa unachochapisha. PNG haina lebo ya "imetengenezwa na AI" wala alama ya maji isiyoonekana; data yake ya maandishi ina prompt na mipangilio, hivyo huenda pamoja na faili unapoishiriki.
 
 ## Kuchangia
 
 Jambo lenye manufaa zaidi unaloweza kufanya ni **kujaribu kadi yako** na kutuambia kilichotokea: jina la GPU, dereva, RAM, `run.json` na mistari ya mwisho ya kumbukumbu (fomu ya tatizo "Hardware test report"). Marekebisho ya nyaraka na ya hati pia yanakaribishwa; tazama [`CONTRIBUTING.md`](CONTRIBUTING.md). Ripoti za usalama hupitia njia ya faragha katika [`SECURITY.md`](SECURITY.md).
+
+Endesha tu amri zilizoandikwa katika hati za hazina hii; ukiwa na shaka kuhusu amri au faili iliyowekwa kwenye maoni, uliza kwanza. Anwani pekee rasmi ya mradi huu ni <https://github.com/alexturkey/z-image-turbo-pascal-4gb>
 
 [Mwongozo wa usakinishaji kwa mawakala wa AI](AGENTS.md) · [Vipimo](docs/MEASUREMENTS.md) · [Utatuzi wa matatizo](docs/TROUBLESHOOTING.md) · [Kujenga injini](docs/BUILD.md) · [Viraka](patches/README.md) · [Prompt](docs/PROMPTS.md) · [Mtu wa tatu](THIRD_PARTY.md) · [Orodha ya mabadiliko](CHANGELOG.md)
 

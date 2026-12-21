@@ -161,11 +161,13 @@ Kami tidak menurunkan jumlah langkah, tidak menambahkan negative prompt, dan tid
 - Berkas model tidak disimpan di sini; berkas itu diunduh dari sumber di atas dengan lisensinya masing-masing (Hugging Face mencantumkan Apache-2.0 untuk semuanya, dibaca pada 2026-11-13). Model card tidak menyebut siapa pemilik gambar yang dihasilkan, dan kami tidak membuat klaim apa pun tentang itu.
 - **cuDNN dan runtime CUDA adalah milik NVIDIA** dan tidak berada di bawah lisensi repositori ini. cuDNN diunduh dari server NVIDIA di bawah lisensi NVIDIA (`--no-cudnn` melewatinya); DLL runtime CUDA ada di zip terpisah yang tidak dimodifikasi (CUDA Toolkit EULA, Attachment A). Rincian dan hal yang tidak dapat kami verifikasi: [`THIRD_PARTY.md`](THIRD_PARTY.md).
 - **Kredit.** Menyertakan berkas `NOTICE` bersama salinan dan karya turunan adalah syarat (Apache-2.0, bagian 4). Di luar itu, baris seperti "Based on Sınırsız Foto by Ali Haydar Öztürk (Ozturk), https://github.com/alexturkey" kami hargai, tetapi tidak diwajibkan.
-- Mohon baca [`ETHICS.md`](ETHICS.md): setiap gambar bersifat sintetis, dan Anda bertanggung jawab atas apa yang Anda publikasikan.
+- Mohon baca [`ETHICS.md`](ETHICS.md): setiap gambar bersifat sintetis, dan Anda bertanggung jawab atas apa yang Anda publikasikan. PNG tidak membawa label "dibuat oleh AI" maupun watermark tak terlihat; data teksnya berisi prompt dan pengaturan pembuatan, jadi ikut terbawa saat berkas dibagikan.
 
 ## Berkontribusi
 
 Hal paling berguna yang bisa Anda lakukan adalah **menguji kartu Anda** dan memberi tahu kami hasilnya: nama GPU, driver, RAM, `run.json`, dan baris-baris terakhir log (formulir issue "Hardware test report"). Perbaikan pada dokumen dan skrip juga kami sambut; lihat [`CONTRIBUTING.md`](CONTRIBUTING.md). Laporan keamanan dikirim lewat jalur privat di [`SECURITY.md`](SECURITY.md).
+
+Jalankan hanya perintah yang tertulis di dokumen repositori ini; jika ragu soal perintah atau berkas dari sebuah komentar, tanyakan dulu. Satu-satunya alamat resmi proyek ini adalah <https://github.com/alexturkey/z-image-turbo-pascal-4gb>
 
 [Panduan pemasangan untuk agen AI](AGENTS.md) · [Pengukuran](docs/MEASUREMENTS.md) · [Pemecahan masalah](docs/TROUBLESHOOTING.md) · [Membangun mesin](docs/BUILD.md) · [Patch](patches/README.md) · [Prompts](docs/PROMPTS.md) · [Pihak ketiga](THIRD_PARTY.md) · [Changelog](CHANGELOG.md)
 

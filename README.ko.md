@@ -161,11 +161,13 @@ stable-diffusion.cpp `master-1088-32d516c` 위에 세 가지를 바꿨습니다(
 - 모델 파일은 여기에 저장하지 않으며, 위의 출처에서 각자의 라이선스에 따라 내려받습니다(Hugging Face에는 모두 Apache-2.0으로 표시되어 있으며, 2026-11-13에 확인했습니다). 모델 카드는 생성된 이미지의 소유자에 대해 아무 말도 하지 않으며, 저희도 이에 대해 어떤 주장도 하지 않습니다.
 - **cuDNN과 CUDA 런타임은 NVIDIA의 자산**이며 이 저장소의 라이선스가 적용되지 않습니다. cuDNN은 NVIDIA 서버에서 NVIDIA의 라이선스에 따라 내려받습니다(`--no-cudnn`으로 건너뜀). CUDA 런타임 DLL은 별도의 수정하지 않은 zip에 들어 있습니다(CUDA Toolkit EULA, Attachment A). 자세한 내용과 저희가 확인하지 못한 부분: [`THIRD_PARTY.md`](THIRD_PARTY.md).
 - **출처 표기.** 사본과 파생물에 `NOTICE` 파일을 함께 두는 것은 조건입니다(Apache-2.0, 4항). 그 밖에 "Based on Sınırsız Foto by Ali Haydar Öztürk (Ozturk), https://github.com/alexturkey" 같은 한 줄을 넣어 주시면 감사하겠지만, 필수는 아닙니다.
-- [`ETHICS.md`](ETHICS.md)를 읽어 주세요. 모든 이미지는 합성된 것이며, 게시하는 내용에 대한 책임은 게시하는 사람에게 있습니다.
+- [`ETHICS.md`](ETHICS.md)를 읽어 주세요. 모든 이미지는 합성된 것이며, 게시하는 내용에 대한 책임은 게시하는 사람에게 있습니다. PNG에는 "AI 생성" 표시도, 보이지 않는 워터마크도 없습니다. 텍스트 데이터에 프롬프트와 생성 설정이 들어 있어, 파일을 공유하면 함께 전달됩니다.
 
 ## 기여하기
 
 가장 도움이 되는 일은 **내 카드를 테스트**하고 결과를 알려 주는 것입니다. GPU 이름, 드라이버, RAM, `run.json`, 로그의 마지막 몇 줄을 보내 주세요("Hardware test report" 이슈 양식). 문서와 스크립트의 수정도 환영합니다. [`CONTRIBUTING.md`](CONTRIBUTING.md)를 참고하세요. 보안 제보는 [`SECURITY.md`](SECURITY.md)의 비공개 경로로 보내 주세요.
+
+이 저장소의 문서에 적힌 명령만 실행하세요. 댓글에 올라온 명령이나 파일이 확실하지 않으면 먼저 물어보세요. 이 프로젝트의 유일한 공식 주소: <https://github.com/alexturkey/z-image-turbo-pascal-4gb>
 
 [AI 에이전트용 설치 안내](AGENTS.md) · [측정값](docs/MEASUREMENTS.md) · [문제 해결](docs/TROUBLESHOOTING.md) · [엔진 빌드](docs/BUILD.md) · [패치](patches/README.md) · [프롬프트](docs/PROMPTS.md) · [서드파티](THIRD_PARTY.md) · [변경 이력](CHANGELOG.md)
 

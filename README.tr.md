@@ -169,10 +169,12 @@ Adımları düşürmeyiz, olumsuz istem eklemeyiz, önbelleği açmayız: model 
 - Model dosyaları burada saklanmaz; yukarıdaki kaynaklardan, kendi lisansları altında indirilir (Hugging Face hepsi için Apache-2.0 gösteriyor, 2026-11-13 tarihinde okundu). Model kartı üretilen resimlerin kime ait olduğu hakkında bir şey söylemiyor ve biz de bu konuda bir iddiada bulunmuyoruz.
 - **cuDNN ve CUDA çalışma zamanı NVIDIA'nın malıdır** ve bu deponun lisansı altında değildir. cuDNN, NVIDIA'nın sunucusundan NVIDIA'nın lisansı altında indirilir (`--no-cudnn` atlar); CUDA çalışma zamanı DLL'leri ayrı, değiştirilmemiş bir zip içindedir (CUDA Toolkit EULA, Ek A). Ayrıntılar ve doğrulayamadıklarımız: [`THIRD_PARTY.md`](THIRD_PARTY.md).
 - **Atıf.** `NOTICE` dosyasını kopyalarla ve türev işlerle birlikte korumak koşuldur (Apache-2.0, madde 4). Ötesinde, "Based on Sınırsız Foto by Ali Haydar Öztürk (Ozturk), https://github.com/alexturkey" gibi bir satır memnuniyetle karşılanır, zorunlu değildir.
-- Lütfen [`ETHICS.md`](ETHICS.md) dosyasını oku: her resim yapaydır ve yayımladığından sen sorumlusun.
+- Lütfen [`ETHICS.md`](ETHICS.md) dosyasını oku: her resim yapaydır ve yayımladığından sen sorumlusun. PNG dosyasında "yapay zekâ üretimi" etiketi de görünmez filigran da yoktur; metin verisinde istem ve üretim ayarları durur, yani dosyayı paylaşırsanız onlar da gider.
 
 ## Katkı
 
 Yapabileceğin en işe yarar şey **kartını test etmek** ve ne olduğunu bize yazmak: ekran kartı adı, sürücü, RAM, `run.json` ve günlüğün son satırları ("Hardware test report" sorun formu). Belgelerde ve betiklerde düzeltmeler de hoş karşılanır; bkz. [`CONTRIBUTING.md`](CONTRIBUTING.md). Güvenlik bildirimleri [`SECURITY.md`](SECURITY.md) içindeki özel yoldan gider.
+
+Yalnız bu repodaki belgelerde yazan komutları çalıştırın; yorumdaki komut ya da dosyadan emin değilseniz sorun. Bu projenin tek resmî adresi: <https://github.com/alexturkey/z-image-turbo-pascal-4gb>
 
 [Yapay zekâ ajanları için kurulum kılavuzu](AGENTS.md) · [Ölçümler](docs/MEASUREMENTS.md) · [Sorun giderme](docs/TROUBLESHOOTING.md) · [Motoru derleme](docs/BUILD.md) · [Yamalar](patches/README.md) · [İstemler](docs/PROMPTS.md) · [Üçüncü taraf](THIRD_PARTY.md) · [Değişiklik günlüğü](CHANGELOG.md)

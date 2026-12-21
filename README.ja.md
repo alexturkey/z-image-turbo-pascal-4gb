@@ -160,11 +160,13 @@ stable-diffusion.cpp `master-1088-32d516c` の上に 3 つの変更を加えて�
 - モデルファイルはここには置いていません。上記の入手元から、それぞれのライセンスのもとでダウンロードされます（Hugging Face ではすべて Apache-2.0 と表示されています。2026-11-13 に確認）。モデルカードには生成された画像の権利者についての記述はなく、私たちもそれについては何も主張しません。
 - **cuDNN と CUDA ランタイムは NVIDIA の所有物**であり、このリポジトリのライセンスの対象ではありません。cuDNN は NVIDIA のサーバーから NVIDIA のライセンスに基づいてダウンロードされます（`--no-cudnn` で省略）。CUDA ランタイムの DLL は、別の無改変の zip に入っています（CUDA Toolkit EULA、Attachment A）。詳細と、確認できなかった点は [`THIRD_PARTY.md`](THIRD_PARTY.md) にあります。
 - **クレジット。** コピーや派生物に `NOTICE` ファイルを付けたままにすることは条件です（Apache-2.0、第 4 条）。それ以上のこととして、"Based on Sınırsız Foto by Ali Haydar Öztürk (Ozturk), https://github.com/alexturkey" のような一行を添えていただけるとありがたいですが、必須ではありません。
-- [`ETHICS.md`](ETHICS.md) をお読みください。すべての画像は合成されたものであり、公開する内容には公開する人が責任を負います。
+- [`ETHICS.md`](ETHICS.md) をお読みください。すべての画像は合成されたものであり、公開する内容には公開する人が責任を負います。 PNG には「AI生成」のラベルも不可視の電子透かしも付きません。テキストデータにプロンプトと生成設定が入るため、ファイルを共有するとそれらも一緒に渡ります。
 
 ## コントリビュート
 
 いちばん役に立つのは、**お使いのカードで試して**結果を教えていただくことです。GPU の名前、ドライバ、RAM、`run.json`、ログの最後の数行を送ってください（"Hardware test report" の Issue フォーム）。ドキュメントやスクリプトの修正も歓迎します。[`CONTRIBUTING.md`](CONTRIBUTING.md) を参照してください。セキュリティに関する報告は、[`SECURITY.md`](SECURITY.md) にある非公開の窓口からお願いします。
+
+このリポジトリの文書に書かれたコマンドだけを実行してください。コメントに書かれたコマンドやファイルに確信が持てないときは、先に質問してください。このプロジェクトの唯一の公式アドレス： <https://github.com/alexturkey/z-image-turbo-pascal-4gb>
 
 [AI エージェント向けインストールガイド](AGENTS.md) · [計測結果](docs/MEASUREMENTS.md) · [トラブルシューティング](docs/TROUBLESHOOTING.md) · [エンジンのビルド](docs/BUILD.md) · [パッチ](patches/README.md) · [プロンプト](docs/PROMPTS.md) · [サードパーティ](THIRD_PARTY.md) · [変更履歴](CHANGELOG.md)
 

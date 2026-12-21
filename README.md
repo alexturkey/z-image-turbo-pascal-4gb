@@ -169,10 +169,12 @@ We do not lower the steps, add a negative prompt or enable caching: the model is
 - Model files are not stored here; they are downloaded from the sources above under their own licenses (Hugging Face lists Apache-2.0 for all of them, read on 2026-11-13). The model card says nothing about who owns generated pictures, and we make no claim about it.
 - **cuDNN and the CUDA runtime are NVIDIA's property** and are not under this repository's license. cuDNN is downloaded from NVIDIA's server under NVIDIA's license (`--no-cudnn` skips it); the CUDA runtime DLLs are in a separate unmodified zip (CUDA Toolkit EULA, Attachment A). Details and what we could not verify: [`THIRD_PARTY.md`](THIRD_PARTY.md).
 - **Credit.** Keeping the `NOTICE` file with copies and derived works is the condition (Apache-2.0, section 4). Beyond that, a line such as "Based on Sınırsız Foto by Ali Haydar Öztürk (Ozturk), https://github.com/alexturkey" is appreciated, not required.
-- Please read [`ETHICS.md`](ETHICS.md): every picture is synthetic, and you are responsible for what you publish.
+- Please read [`ETHICS.md`](ETHICS.md): every picture is synthetic, and you are responsible for what you publish. The PNG carries no "AI-generated" label and no invisible watermark; its text data holds the prompt and generation settings, so they travel with the file when you share it.
 
 ## Contributing
 
 The most useful thing you can do is **test your card** and tell us what happened: GPU name, driver, RAM, the `run.json` and the last lines of the log (the "Hardware test report" issue form). Fixes to the documents and to the scripts are welcome too; see [`CONTRIBUTING.md`](CONTRIBUTING.md). Security reports go through the private route in [`SECURITY.md`](SECURITY.md).
+
+Run only the commands written in this repository's documents; if you are unsure about a command or file posted in a comment, ask first. The only official address of this project is <https://github.com/alexturkey/z-image-turbo-pascal-4gb>
 
 [Install guide for AI agents](AGENTS.md) · [Measurements](docs/MEASUREMENTS.md) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [Building the engine](docs/BUILD.md) · [Patches](patches/README.md) · [Prompts](docs/PROMPTS.md) · [Third-party](THIRD_PARTY.md) · [Changelog](CHANGELOG.md)
